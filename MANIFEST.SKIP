@@ -14,9 +14,8 @@
 # Common backup files:
 \.bak$
 
-# VCS files:
-\.git/
-\.gitignore
+# VCS files, etc:
+^\.git
 
 # META files:
 ^MYMETA.yml$
